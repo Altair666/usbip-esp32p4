@@ -1,6 +1,6 @@
 # USB/IP Server for ESP32-P4
 
-A standalone USB/IP server running on the ESP32-P4-Nano that exports locally-connected USB devices over Ethernet. Plug in USB devices (directly or via a hub), and they appear as native USB devices on remote machines running Linux, Windows, or macOS.
+A standalone USB/IP server running on the ESP32-P4-Module High-performance that exports locally-connected USB devices over Ethernet. Plug in USB devices (directly or via a hub), and they appear as native USB devices on remote machines running Linux, Windows, or macOS.
 
 ## Features
 
@@ -28,7 +28,7 @@ A standalone USB/IP server running on the ESP32-P4-Nano that exports locally-con
 ### Prerequisites
 
 - [ESP-IDF v5.5](https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32p4/get-started/) with ESP32-P4 support
-- ESP32-P4-Nano board with IP101 Ethernet PHY
+- ESP32-P4-Module High-performance board with IP101 Ethernet PHY
 - USB device(s) to export
 
 ### Build and Flash
@@ -162,7 +162,7 @@ Key settings in `sdkconfig.defaults`:
 | `USBIP_MAX_CLIENTS` | 4 | Maximum concurrent client connections |
 | `USBIP_HOSTNAME` | `usbip-esp32p4` | mDNS hostname |
 
-### Ethernet Pin Map (ESP32-P4-Nano + IP101)
+### Ethernet Pin Map (ESP32-P4-Module High-performance)
 
 | Signal | GPIO |
 |--------|------|
