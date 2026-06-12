@@ -17,7 +17,7 @@ A standalone USB/IP server running on the ESP32-P4-Nano that exports locally-con
 
 | Component | Specification |
 |-----------|--------------|
-| Board | ESP32-P4-Nano |
+| Board | ESP32-P4-Module High-performance Development Board |
 | Ethernet PHY | IP101 (RMII) |
 | USB | USB 2.0 OTG High-Speed, 16 host channels |
 | Memory | 768 KB internal SRAM + 32 MB PSRAM |
@@ -70,7 +70,7 @@ usbip attach -r 192.168.1.24 -b 1-1
 
 ### Web Dashboard
 
-Open `http://192.168.1.24/` in a browser for the real-time monitoring dashboard.
+Find adress in router (`DHCP`) and connect on it in a browser for the real-time monitoring dashboard.
 
 The dashboard shows:
 - System status (memory, uptime, device count)
@@ -83,7 +83,7 @@ The dashboard shows:
 ## Architecture
 
 ```
-ESP32-P4-Nano
+ESP32-P4-Module High-performance Development Board
 +---------------------------------------------------+
 |  Core 0 (high priority)    Core 1 (network)       |
 |  +------------------+      +------------------+   |
@@ -96,7 +96,7 @@ ESP32-P4-Nano
 |                            +------------------+   |
 +------------+-------------------+------------------+
              |                   |
-        USB-A Port          RJ45 Ethernet
+        USB-A Port (1st lower)         RJ45 Ethernet
 ```
 
 ### Components
