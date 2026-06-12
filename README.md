@@ -225,5 +225,5 @@ This is more than sufficient for most USB devices. IC programmers, HID devices, 
 
 This project builds on the [USB/IP protocol](https://www.kernel.org/doc/html/latest/usb/usbip_protocol.html) originally developed by Takahiro Hirofuchi.
 
-nano https://files.waveshare.com/wiki/ESP32-P4-NANO/ESP32-P4-NANO-schematic.pdf
+nano https://files.waveshare.com/wiki/ESP32-P4-NANO/ESP32-P4-NANO-schematic.pdf 
 dev https://files.waveshare.com/wiki/ESP32-P4-Module-DEV-KIT/ESP32-P4-Module-DEV-KIT.pdf
